@@ -1,0 +1,10 @@
+./backup.sh: line 2: [0: command not found
+tar: Removing leading `/' from member names
+Backup saved to /srv/backups/_2027-01-01.tar.gz
+./backup.sh: line 2: [1: command not found
+/srv/nothing does not exist
+./backup.sh: line 2: [1: command not found
+tar: Removing leading `/' from member names
+Backup saved to /srv/backups/sales381_2027-01-01.tar.gz
+srv/sales381/
+srv/sales381/target.txt
