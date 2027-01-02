@@ -1,0 +1,2 @@
+30 2 * * * /home/piyushubuntulinuxuser/csc4726-final-2312381/backup.sh sales381
+30 2 * * * /home/piyushubuntulinuxuser/csc4726-final-2312381/backup.sh hr381
